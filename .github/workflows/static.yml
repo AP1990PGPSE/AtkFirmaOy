@@ -22,9 +22,9 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
- build:
+  build:
     name: Lint
-      runs-on: ubuntu-latest
+    runs-on: ubuntu-latest
 
     permissions:
       # contents permission to clone the repository
@@ -52,7 +52,7 @@ jobs:
         env:
           # To report GitHub Actions status checks
           VALIDATE_ALL_CODEBASE: true
-          VALIDATEE_HTML: true
+          VALIDATE_HTML: true
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           
   # Single deploy job since we're just deploying
